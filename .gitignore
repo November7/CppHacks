@@ -1,0 +1,23 @@
+# --- PODSTAWOWE ---
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Pliki wykonywalne
+*.exe
+*.out
+*.app
+
+# Debug / profiling
+*.pdb
+*.idb
+*.ilk
+*.gcda
+*.gcno
+*.gcov
